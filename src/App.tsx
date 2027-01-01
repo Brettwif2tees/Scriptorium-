@@ -11,7 +11,7 @@ import { TopBar } from "./components/TopBar";
 import { ReadingDesk } from "./components/ReadingDesk";
 import { PlanEditor } from "./components/PlanEditor";
 import { ImportDrawer } from "./components/ImportDrawer";
-import { LEB_URL, LOGOS_URL } from "./lib/scriptureStore";
+import { BSB_URL } from "./lib/scriptureStore";
 import {
   calculateReadingTimeMin,
   getCachedWordCounts,
@@ -361,23 +361,14 @@ export default function App() {
           </span>
           <span>
             <a
-              href={LEB_URL}
+              href={BSB_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="underline underline-offset-4 hover:text-[#1F1A15]"
             >
-              LEB
+              BSB
             </a>{" "}
-            © 2012{" "}
-            <a
-              href={LOGOS_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-[#1F1A15]"
-            >
-              Logos Bible Software
-            </a>{" "}
-            · WEB Apocrypha (Public Domain)
+            (Public Domain) · WEB Apocrypha (Public Domain)
           </span>
         </div>
       </footer>

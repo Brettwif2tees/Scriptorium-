@@ -1,7 +1,7 @@
 // Auto-generated from Inductive_Bible_in_a_Year_Plan Excel/CSV attachment.
 // Preserves all 52 sequential weeks (312 daily slots, including the duplicate Week 13).
 // Psalms and Proverbs companion columns have been removed as requested.
-// Reading times calculated at 160 words per minute from the bundled LEB and WEB Apocrypha text.
+// Reading times calculated at 160 words per minute from the bundled BSB and WEB Apocrypha text.
 
 import type { PlanEntry } from "../types/plan";
 
@@ -27,7 +27,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Genesis",
     "section": "Gen 5-9",
-    "readingTimeMin": 18,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -53,7 +53,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Genesis",
     "section": "Gen 16-20",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -66,7 +66,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Genesis",
     "section": "Gen 21-25v18",
-    "readingTimeMin": 25,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -79,7 +79,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Genesis",
     "section": "Gen 25v19-28",
-    "readingTimeMin": 19,
+    "readingTimeMin": 18,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -92,7 +92,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Genesis",
     "section": "Gen 29-31",
-    "readingTimeMin": 21,
+    "readingTimeMin": 19,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -105,7 +105,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Genesis",
     "section": "Gen 32-36",
-    "readingTimeMin": 22,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -118,7 +118,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Genesis",
     "section": "Gen 37-41",
-    "readingTimeMin": 27,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -131,7 +131,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Genesis",
     "section": "Gen 42-45",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -144,7 +144,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Genesis",
     "section": "Gen 46-50",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -170,7 +170,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Exodus",
     "section": "Ex 1-4v28",
-    "readingTimeMin": 17,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -183,7 +183,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Exodus",
     "section": "Ex 4v29-7v13",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -196,7 +196,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Exodus",
     "section": "Ex 7(v14)-11",
-    "readingTimeMin": 22,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -209,7 +209,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Exodus",
     "section": "Ex 12-14",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -222,7 +222,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Exodus",
     "section": "Ex 15-18",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -261,7 +261,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Exodus",
     "section": "Ex 25-27",
-    "readingTimeMin": 15,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -274,7 +274,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Exodus",
     "section": "Ex 28-29",
-    "readingTimeMin": 16,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -287,7 +287,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Exodus",
     "section": "Ex 30-34",
-    "readingTimeMin": 25,
+    "readingTimeMin": 24,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -300,7 +300,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Exodus",
     "section": "Ex 35-40",
-    "readingTimeMin": 31,
+    "readingTimeMin": 28,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -326,7 +326,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Leviticus",
     "section": "Lev 1-4",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -339,7 +339,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Leviticus",
     "section": "Lev 5-7",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -352,7 +352,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Leviticus",
     "section": "Lev 8-10",
-    "readingTimeMin": 14,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -365,7 +365,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Leviticus",
     "section": "Lev 11-13",
-    "readingTimeMin": 20,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -378,7 +378,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Leviticus",
     "section": "Lev 14-15",
-    "readingTimeMin": 17,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -391,7 +391,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Leviticus",
     "section": "Lev 16-18",
-    "readingTimeMin": 14,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -404,7 +404,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Leviticus",
     "section": "Lev 19-20",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -417,7 +417,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Leviticus",
     "section": "Lev 21-23",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -430,7 +430,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Leviticus",
     "section": "Lev 24-25",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -443,7 +443,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Leviticus",
     "section": "Lev 26-27",
-    "readingTimeMin": 14,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -482,7 +482,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Numbers",
     "section": "Num 1-4",
-    "readingTimeMin": 26,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -495,7 +495,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Numbers",
     "section": "Num 5-7",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -573,7 +573,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Numbers",
     "section": "Num 22-25",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -586,7 +586,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Numbers",
     "section": "Num 26-30",
-    "readingTimeMin": 25,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -599,7 +599,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Numbers",
     "section": "Num 31-32",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -612,7 +612,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Numbers",
     "section": "Num 33-36",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -638,7 +638,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Deuteronomy",
     "section": "Deu 1:1-4:43",
-    "readingTimeMin": 29,
+    "readingTimeMin": 26,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -651,7 +651,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Deuteronomy",
     "section": "Deu 4:44-6",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -664,7 +664,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Deuteronomy",
     "section": "Deu 7-9",
-    "readingTimeMin": 15,
+    "readingTimeMin": 14,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -677,7 +677,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Deuteronomy",
     "section": "Deu 10-11:32",
-    "readingTimeMin": 10,
+    "readingTimeMin": 9,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -690,7 +690,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Deuteronomy",
     "section": "Deu 12-16",
-    "readingTimeMin": 25,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -703,7 +703,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Deuteronomy",
     "section": "Deu 17-20",
-    "readingTimeMin": 17,
+    "readingTimeMin": 14,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -716,7 +716,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Deuteronomy",
     "section": "Deu 21-23",
-    "readingTimeMin": 15,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -729,7 +729,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Deuteronomy",
     "section": "Deu 24-26",
-    "readingTimeMin": 12,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -742,7 +742,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Deuteronomy",
     "section": "Deu 27-30",
-    "readingTimeMin": 27,
+    "readingTimeMin": 24,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -755,7 +755,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Deuteronomy",
     "section": "Deu 31-34",
-    "readingTimeMin": 22,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -794,7 +794,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Joshua",
     "section": "Josh 1-5",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -807,7 +807,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Joshua",
     "section": "Josh 6-11:15",
-    "readingTimeMin": 33,
+    "readingTimeMin": 32,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -820,7 +820,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Joshua",
     "section": "Josh 11:16-17",
-    "readingTimeMin": 23,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -833,7 +833,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Joshua",
     "section": "Josh 18-21",
-    "readingTimeMin": 17,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -872,7 +872,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Judges",
     "section": "Jud 1-4",
-    "readingTimeMin": 19,
+    "readingTimeMin": 18,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -885,7 +885,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Judges",
     "section": "Jud 5-8",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -898,7 +898,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Judges",
     "section": "Jud 6-9",
-    "readingTimeMin": 29,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -911,7 +911,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Judges",
     "section": "Jud 10-16",
-    "readingTimeMin": 31,
+    "readingTimeMin": 30,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -924,7 +924,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Judges",
     "section": "Jud 17-21",
-    "readingTimeMin": 28,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -950,7 +950,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Ruth + 1 Samuel",
     "section": "Ruth +1 Sam 1-2",
-    "readingTimeMin": 27,
+    "readingTimeMin": 26,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -963,7 +963,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Ruth + 1 Samuel",
     "section": "1 Sam 3-7",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -976,7 +976,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Ruth + 1 Samuel",
     "section": "1 Sam 8-15",
-    "readingTimeMin": 43,
+    "readingTimeMin": 40,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -989,7 +989,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Ruth + 1 Samuel",
     "section": "1 Sam 16-20",
-    "readingTimeMin": 32,
+    "readingTimeMin": 30,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1002,7 +1002,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Ruth + 1 Samuel",
     "section": "1 Sam 21-26",
-    "readingTimeMin": 31,
+    "readingTimeMin": 28,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1015,7 +1015,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Ruth + 1 Samuel",
     "section": "1 Sam 27-31",
-    "readingTimeMin": 18,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1028,7 +1028,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "2 Samuel",
     "section": "2 Sam 1-5",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1041,7 +1041,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "2 Samuel",
     "section": "2 Sam 6-10",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1054,7 +1054,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "2 Samuel",
     "section": "2 Sam 11-14",
-    "readingTimeMin": 25,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1067,7 +1067,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "2 Samuel",
     "section": "2 Sam 15-20",
-    "readingTimeMin": 39,
+    "readingTimeMin": 35,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1080,7 +1080,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "2 Samuel",
     "section": "2 Sam 21-24",
-    "readingTimeMin": 21,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1106,7 +1106,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "1+2 Kings",
     "section": "1 Kng 1-4",
-    "readingTimeMin": 28,
+    "readingTimeMin": 26,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1119,7 +1119,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "1+2 Kings",
     "section": "1 Kng 5-9",
-    "readingTimeMin": 37,
+    "readingTimeMin": 33,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1132,7 +1132,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "1+2 Kings",
     "section": "1 Kng 10-11",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1145,7 +1145,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "1+2 Kings",
     "section": "1 Kng 12-16:28",
-    "readingTimeMin": 30,
+    "readingTimeMin": 29,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1158,7 +1158,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "1+2 Kings",
     "section": "1 Kng 16:29-22:40",
-    "readingTimeMin": 40,
+    "readingTimeMin": 38,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1184,7 +1184,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "1+2 Kings",
     "section": "2 Kng 3:1-8:15",
-    "readingTimeMin": 34,
+    "readingTimeMin": 33,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1197,7 +1197,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "1+2 Kings",
     "section": "2 Kng 8:16-13:25",
-    "readingTimeMin": 31,
+    "readingTimeMin": 29,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1210,7 +1210,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "1+2 Kings",
     "section": "2 Kng 14-17",
-    "readingTimeMin": 24,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1223,7 +1223,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "1+2 Kings",
     "section": "2 Kng 18-21",
-    "readingTimeMin": 23,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1236,7 +1236,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "1+2 Kings",
     "section": "2 Kng 22-25",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1262,7 +1262,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Isaiah",
     "section": "Isa 1-6",
-    "readingTimeMin": 21,
+    "readingTimeMin": 19,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1275,7 +1275,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Isaiah",
     "section": "Isa 7-12",
-    "readingTimeMin": 21,
+    "readingTimeMin": 19,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1288,7 +1288,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Isaiah",
     "section": "Isa 13-18",
-    "readingTimeMin": 17,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1301,7 +1301,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Isaiah",
     "section": "Isa 19-23",
-    "readingTimeMin": 15,
+    "readingTimeMin": 14,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1314,7 +1314,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Isaiah",
     "section": "Isa 24-27",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1327,7 +1327,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Isaiah",
     "section": "Isa 28-35",
-    "readingTimeMin": 29,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1353,7 +1353,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Isaiah",
     "section": "Isa 40-47",
-    "readingTimeMin": 34,
+    "readingTimeMin": 33,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1366,7 +1366,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Isaiah",
     "section": "Isa 48-55",
-    "readingTimeMin": 26,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1379,7 +1379,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Isaiah",
     "section": "Isa 56-59",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1392,7 +1392,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Isaiah",
     "section": "Isa 60-66",
-    "readingTimeMin": 24,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1496,7 +1496,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Amos + Obidiah",
     "section": "Am 1-2",
-    "readingTimeMin": 6,
+    "readingTimeMin": 5,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1509,7 +1509,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Amos + Obidiah",
     "section": "Am 3-6",
-    "readingTimeMin": 12,
+    "readingTimeMin": 11,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1522,7 +1522,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Amos + Obidiah",
     "section": "Am 7-9",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1600,7 +1600,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Johnah + Nahum",
     "section": "Mich 5-7",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1665,7 +1665,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Michiah + Habakkuk + Zephaniah",
     "section": "Hab 1-3",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1678,7 +1678,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Michiah + Habakkuk + Zephaniah",
     "section": "Zeph 1-3",
-    "readingTimeMin": 10,
+    "readingTimeMin": 9,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1808,7 +1808,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Job",
     "section": "Job 1-14",
-    "readingTimeMin": 37,
+    "readingTimeMin": 34,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1821,7 +1821,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Job",
     "section": "Job 15-21",
-    "readingTimeMin": 19,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1834,7 +1834,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Job",
     "section": "Job 22-31",
-    "readingTimeMin": 25,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1847,7 +1847,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Job",
     "section": "Job 32-38",
-    "readingTimeMin": 21,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1860,7 +1860,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Job",
     "section": "Job 39-42",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1899,7 +1899,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "The Teacher",
     "section": "Ecc 3v16-6v12",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1964,7 +1964,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Jeremiah",
     "section": "Jer 1-6",
-    "readingTimeMin": 31,
+    "readingTimeMin": 29,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1977,7 +1977,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Jeremiah",
     "section": "Jer 7-12",
-    "readingTimeMin": 28,
+    "readingTimeMin": 26,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -1990,7 +1990,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Jeremiah",
     "section": "Jer 13-17",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2003,7 +2003,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Jeremiah",
     "section": "Jer 18-22",
-    "readingTimeMin": 20,
+    "readingTimeMin": 19,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2016,7 +2016,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Jeremiah",
     "section": "Jer 23-25",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2029,7 +2029,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Jeremiah",
     "section": "Jer 26-29",
-    "readingTimeMin": 19,
+    "readingTimeMin": 18,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2042,7 +2042,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Jeremiah + Lamentations",
     "section": "Jer 30-33",
-    "readingTimeMin": 27,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2055,7 +2055,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Jeremiah + Lamentations",
     "section": "Jer 34-39",
-    "readingTimeMin": 30,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2068,7 +2068,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Jeremiah + Lamentations",
     "section": "Jer 40-45",
-    "readingTimeMin": 25,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2081,7 +2081,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Jeremiah + Lamentations",
     "section": "Jer 46-52",
-    "readingTimeMin": 49,
+    "readingTimeMin": 44,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2120,7 +2120,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Ezekiel",
     "section": "Eze 1-3",
-    "readingTimeMin": 12,
+    "readingTimeMin": 11,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2133,7 +2133,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Ezekiel",
     "section": "Eze 4-11",
-    "readingTimeMin": 31,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2146,7 +2146,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Ezekiel",
     "section": "Eze 12-17",
-    "readingTimeMin": 33,
+    "readingTimeMin": 30,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2159,7 +2159,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Ezekiel",
     "section": "Eze 18-24",
-    "readingTimeMin": 43,
+    "readingTimeMin": 39,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2172,7 +2172,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Ezekiel",
     "section": "Eze 25-28",
-    "readingTimeMin": 19,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2185,7 +2185,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Ezekiel",
     "section": "Eze 29-32",
-    "readingTimeMin": 20,
+    "readingTimeMin": 18,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2198,7 +2198,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Ezekiel",
     "section": "Eze 33-34",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2211,7 +2211,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Ezekiel",
     "section": "Eze 35-37",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2224,7 +2224,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Ezekiel",
     "section": "Eze 38-39",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2237,7 +2237,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Ezekiel",
     "section": "Eze 40-43:5",
-    "readingTimeMin": 20,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2250,7 +2250,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Ezekiel",
     "section": "Eze 43:6-48:35",
-    "readingTimeMin": 35,
+    "readingTimeMin": 31,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2276,7 +2276,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Daniel",
     "section": "Esther",
-    "readingTimeMin": 34,
+    "readingTimeMin": 32,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2289,7 +2289,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Daniel",
     "section": "Dan 1-4",
-    "readingTimeMin": 29,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2302,7 +2302,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Daniel",
     "section": "Dan 5-7",
-    "readingTimeMin": 19,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2315,7 +2315,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Daniel",
     "section": "Dan 8-9",
-    "readingTimeMin": 12,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2328,7 +2328,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Daniel",
     "section": "Dan 10-12",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2354,7 +2354,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Ezra + Nehamiah",
     "section": "Ez 1-6",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2380,7 +2380,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Ezra + Nehamiah",
     "section": "Neh 1-7",
-    "readingTimeMin": 30,
+    "readingTimeMin": 28,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2393,7 +2393,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Ezra + Nehamiah",
     "section": "Neh 8-12",
-    "readingTimeMin": 26,
+    "readingTimeMin": 25,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2432,7 +2432,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Zechariah + Malachi",
     "section": "Zech 1-6",
-    "readingTimeMin": 14,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2458,7 +2458,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Zechariah + Malachi",
     "section": "Zech 9-11",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2510,7 +2510,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "1 Chronicles",
     "section": "1 Ch 1-9",
-    "readingTimeMin": 40,
+    "readingTimeMin": 39,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2536,7 +2536,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "1 Chronicles",
     "section": "1 Ch 10-14",
-    "readingTimeMin": 18,
+    "readingTimeMin": 17,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2588,7 +2588,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "2 Chronicles",
     "section": "2 Ch 1-5",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2601,7 +2601,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "2 Chronicles",
     "section": "2 Ch 6-9",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2614,7 +2614,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "2 Chronicles",
     "section": "2 Ch 10-16",
-    "readingTimeMin": 22,
+    "readingTimeMin": 21,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2627,7 +2627,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "2 Chronicles",
     "section": "2 Ch 17-22:9",
-    "readingTimeMin": 24,
+    "readingTimeMin": 23,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2744,7 +2744,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Matthew",
     "section": "Matt 1-7",
-    "readingTimeMin": 29,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2757,7 +2757,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Matthew",
     "section": "Matt 8-13",
-    "readingTimeMin": 36,
+    "readingTimeMin": 33,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2770,7 +2770,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Matthew",
     "section": "Matt 14-20",
-    "readingTimeMin": 33,
+    "readingTimeMin": 30,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2783,7 +2783,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Matthew",
     "section": "Matt 21-25",
-    "readingTimeMin": 32,
+    "readingTimeMin": 29,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2796,7 +2796,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Matthew",
     "section": "Matt 26-28",
-    "readingTimeMin": 22,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2835,7 +2835,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Hebrews + Jacob's Wisdom",
     "section": "Heb 5-10",
-    "readingTimeMin": 21,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2861,7 +2861,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Hebrews + Jacob's Wisdom",
     "section": "Ja 1, 2:1-13, 2:14-26, 3:1-12",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2900,7 +2900,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Mark",
     "section": "Ma 1-5",
-    "readingTimeMin": 27,
+    "readingTimeMin": 24,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2913,7 +2913,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Mark",
     "section": "Ma 6-8:21",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2926,7 +2926,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Mark",
     "section": "Ma 8:22-10:45",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -2952,7 +2952,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Mark",
     "section": "Ma 10:46-16:8",
-    "readingTimeMin": 35,
+    "readingTimeMin": 32,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3056,7 +3056,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Luke + Acts",
     "section": "Lu 1:1 – 4:13",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3069,7 +3069,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Luke + Acts",
     "section": "Lu 4:14 – 9:50",
-    "readingTimeMin": 43,
+    "readingTimeMin": 39,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3082,7 +3082,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Luke + Acts",
     "section": "Lu 6:17 – 9:50",
-    "readingTimeMin": 30,
+    "readingTimeMin": 27,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3095,7 +3095,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Luke + Acts",
     "section": "Lu 9:51 – 19:27",
-    "readingTimeMin": 61,
+    "readingTimeMin": 55,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3108,7 +3108,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Luke + Acts",
     "section": "Lu 19:28 – 23:56",
-    "readingTimeMin": 30,
+    "readingTimeMin": 28,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3121,7 +3121,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 5,
     "book": "Luke + Acts",
     "section": "Lu 23:26-24:53",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3134,7 +3134,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Luke + Acts",
     "section": "Act 1-5",
-    "readingTimeMin": 27,
+    "readingTimeMin": 24,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3147,7 +3147,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Luke + Acts",
     "section": "Act 6:1-12:24",
-    "readingTimeMin": 39,
+    "readingTimeMin": 35,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3160,7 +3160,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Luke + Acts",
     "section": "Act 12:25-15:35",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3173,7 +3173,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Luke + Acts",
     "section": "Act 15:36-20",
-    "readingTimeMin": 29,
+    "readingTimeMin": 26,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3186,7 +3186,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Luke + Acts",
     "section": "Act 21-28",
-    "readingTimeMin": 44,
+    "readingTimeMin": 39,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3212,7 +3212,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Romans",
     "section": "Rom 1-4",
-    "readingTimeMin": 16,
+    "readingTimeMin": 15,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3225,7 +3225,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Romans",
     "section": "Rom 5-8",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3238,7 +3238,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Romans",
     "section": "Rom 9-11",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3290,7 +3290,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Ephesians + Galatians",
     "section": "Eph 1-3",
-    "readingTimeMin": 9,
+    "readingTimeMin": 8,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3303,7 +3303,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "Ephesians + Galatians",
     "section": "Eph 4-6",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3316,7 +3316,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "Ephesians + Galatians",
     "section": "Gal 1-2",
-    "readingTimeMin": 7,
+    "readingTimeMin": 6,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3524,7 +3524,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "1 Corinthians",
     "section": "1 Cor 1-4",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3550,7 +3550,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "1 Corinthians",
     "section": "1 Cor 8-11",
-    "readingTimeMin": 15,
+    "readingTimeMin": 14,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3602,7 +3602,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "2 Corinthians",
     "section": "2 Cor 1-7",
-    "readingTimeMin": 20,
+    "readingTimeMin": 19,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3628,7 +3628,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "2 Corinthians",
     "section": "2 Cor 10-13",
-    "readingTimeMin": 14,
+    "readingTimeMin": 13,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3758,7 +3758,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "John",
     "section": "Jn 1-4",
-    "readingTimeMin": 22,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3771,7 +3771,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "John",
     "section": "Jn 5-10",
-    "readingTimeMin": 43,
+    "readingTimeMin": 39,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3784,7 +3784,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "John",
     "section": "Jn 11-12",
-    "readingTimeMin": 15,
+    "readingTimeMin": 14,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3797,7 +3797,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "John",
     "section": "Jn 13-17",
-    "readingTimeMin": 24,
+    "readingTimeMin": 22,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3810,7 +3810,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "John",
     "section": "Jn 18-21",
-    "readingTimeMin": 23,
+    "readingTimeMin": 20,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3849,7 +3849,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 1,
     "book": "1, 2, 3 John",
     "section": "1 John",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3862,7 +3862,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 2,
     "book": "1, 2, 3 John",
     "section": "1 John",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3875,7 +3875,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "1, 2, 3 John",
     "section": "1 John",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3888,7 +3888,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "1, 2, 3 John",
     "section": "1 John",
-    "readingTimeMin": 17,
+    "readingTimeMin": 16,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3914,7 +3914,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 0,
     "book": "Revelation",
     "section": "Rev 1-3",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3953,7 +3953,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 3,
     "book": "Revelation",
     "section": "Rev 8v6-11",
-    "readingTimeMin": 11,
+    "readingTimeMin": 10,
     "kind": "reading",
     "completed": false,
     "note": ""
@@ -3966,7 +3966,7 @@ export const INITIAL_PLAN_ENTRIES: PlanEntry[] = [
     "daySlot": 4,
     "book": "Revelation",
     "section": "Rev 12-15",
-    "readingTimeMin": 13,
+    "readingTimeMin": 12,
     "kind": "reading",
     "completed": false,
     "note": ""

@@ -37,16 +37,28 @@ body {
     url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
 }
 
-/* Classical drop cap for the opening paragraph of a reading */
+/* Classical 2-line drop cap for the opening paragraph of a reading */
 .scriptorium-dropcap::first-letter {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 3.35rem;
-  line-height: 0.78;
+  font-size: 3.55em;
+  line-height: 0.74;
   float: left;
-  margin-right: 0.5rem;
-  margin-top: 0.14rem;
+  margin-right: 0.28em;
+  margin-top: 0.22em;
   color: #8C3227;
+}
+
+@supports (initial-letter: 2) or (-webkit-initial-letter: 2) {
+  .scriptorium-dropcap::first-letter {
+    float: none;
+    font-size: inherit;
+    line-height: inherit;
+    margin-top: 0;
+    margin-right: 0.35rem;
+    -webkit-initial-letter: 2;
+    initial-letter: 2;
+  }
 }
 
 /* Authentic small caps for divine name (LORD) matching source Bibles */

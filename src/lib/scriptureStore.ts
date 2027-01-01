@@ -15,11 +15,9 @@ const STORE_NAME = "chapters";
 const NET_CACHE_STORE = "net_cache";
 const NET_RANGE_CACHE_STORE = "net_range_cache";
 
-export const LEB_COPYRIGHT_NOTICE =
-  "Scripture quotations marked (LEB) are from the Lexham English Bible. Copyright 2012 Logos Bible Software. Lexham is a registered trademark of Logos Bible Software.";
-
-export const LEB_URL = "http://lexhamenglishbible.com";
-export const LOGOS_URL = "http://logos.com";
+export const BSB_URL = "https://berean.bible";
+export const BSB_NOTICE =
+  "Scripture quotations are from the Berean Standard Bible (BSB), placed in the public domain (CC0).";
 
 interface BundledFormattedBook {
   book: string;
@@ -51,7 +49,7 @@ export async function getBundledManifest(): Promise<BundledManifest | null> {
 }
 
 async function fetchBundledBook(
-  translationDir: "leb" | "web",
+  translationDir: "bsb" | "web",
   book: string
 ): Promise<BundledFormattedBook | null> {
   const canonical = normalizeBookName(book) ?? book.trim();
@@ -343,7 +341,7 @@ function chaptersToContinuousBlocks(
  * Resolves a passage strictly by source formatting:
  * 1. User-imported IndexedDB overrides (if ALL chapters of range exist in custom store)
  * 2. Deuterocanon / Apocrypha (Week 34): bundled local WEB Updated USFM blocks
- * 3. All 66 canonical books: bundled local LEB USFM blocks (Lexham English Bible)
+ * 3. All 66 canonical books: bundled local BSB USFM blocks (Berean Standard Bible)
  */
 export async function resolveRangeFromLibrary(
   range: ParsedRange
@@ -372,8 +370,8 @@ export async function resolveRangeFromLibrary(
 
   const meta = getBookMeta(range.book);
   const isApocrypha = meta?.testament === "Deuterocanon";
-  const translationDir = isApocrypha ? "web" : "leb";
-  const translationCode = isApocrypha ? "WEB" : "LEB";
+  const translationDir = isApocrypha ? "web" : "bsb";
+  const translationCode = isApocrypha ? "WEB" : "BSB";
 
   const bundled = await fetchBundledBook(translationDir, range.book);
   if (!bundled) {
@@ -505,8 +503,8 @@ export function formatTranslationLabel(code: string): string {
   switch (code.toUpperCase()) {
     case "WEB":
       return "WEB Apocrypha · Public Domain";
-    case "LEB":
-      return "LEB · Lexham English Bible";
+    case "BSB":
+      return "BSB · Berean Standard Bible";
     case "CSB":
       return "CSB · Local Import";
     default:

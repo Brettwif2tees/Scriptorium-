@@ -26,7 +26,7 @@ export function exportPlanToCsv(entries: PlanEntry[], planYear: number): void {
       e.dayOfWeek,
       e.book,
       e.kind === "open" && !e.section.trim() ? "Open Day" : e.section,
-      e.readingTimeMin ?? "",
+      e.kind === "study" ? "60+" : (e.readingTimeMin ?? ""),
       e.kind,
       e.completed ? "Yes" : "No",
       e.note ?? "",
@@ -171,7 +171,10 @@ export function importPlanFromCsv(raw: string): PlanEntry[] {
         isOpen && (!cleanSection || upperSection === "BUFFER")
           ? "Open Day"
           : cleanSection,
-      readingTimeMin: parsedTime && !Number.isNaN(parsedTime) ? parsedTime : null,
+      readingTimeMin:
+        !isStudy && !isOpen && parsedTime && !Number.isNaN(parsedTime)
+          ? parsedTime
+          : null,
       kind: isStudy ? "study" : isOpen ? "open" : "reading",
       completed: /^yes|true|1$/i.test(compCol || ""),
       note: noteCol || "",

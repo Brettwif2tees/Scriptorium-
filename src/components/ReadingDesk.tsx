@@ -1,5 +1,12 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
-import { Check, ChevronLeft, ChevronRight, Pencil, Upload } from "lucide-react";
+import {
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  ExternalLink,
+  Upload,
+} from "lucide-react";
+import { QuillDivider } from "./QuillDivider";
 import type {
   AppPreferences,
   EntryKind,
@@ -18,8 +25,7 @@ import {
 import { parseSectionReferences } from "../lib/referenceParser";
 import {
   formatTranslationLabel,
-  LEB_URL,
-  LOGOS_URL,
+  BSB_URL,
   resolveRangesFromLibrary,
 } from "../lib/scriptureStore";
 import {
@@ -177,8 +183,8 @@ export function ReadingDesk({
     const first = resolved.find((r) => r.blocks.length > 0);
     return first?.translation ?? "";
   }, [resolved]);
-  const hasLebTranslation = useMemo(
-    () => resolved.some((r) => r.blocks.length > 0 && r.translation === "LEB"),
+  const hasBsbTranslation = useMemo(
+    () => resolved.some((r) => r.blocks.length > 0 && r.translation === "BSB"),
     [resolved]
   );
   const activeTranslation = activeTranslationCode
@@ -293,6 +299,9 @@ export function ReadingDesk({
           {activeEntry.book && (
             <span className="text-[#5C5145]">{activeEntry.book}</span>
           )}
+          {activeEntry.kind === "reading" && hasLoadedBlocks && (
+            <span className="text-[#786B5B]">{activeTranslation}</span>
+          )}
         </div>
       </div>
 
@@ -301,7 +310,7 @@ export function ReadingDesk({
         {/* Main Reading Folio (~68%) */}
         <article className="lg:col-span-8">
           {/* Reading Title & Primary Actions */}
-          <div className="mt-3 border-b border-[#DDD3C1] pb-6">
+          <div className="mt-3 pb-2">
             {activeEntry.id === todayEntryId && todayStatus === "upcoming" && (
               <p className="mb-1.5 text-xs font-medium text-[#8C3227]">
                 Opening day · Begins on the first Monday of{" "}
@@ -309,42 +318,47 @@ export function ReadingDesk({
               </p>
             )}
             <div className="flex flex-nowrap items-center justify-between gap-3 sm:gap-4">
-              <h1 className="min-w-0 flex-1 font-[family-name:var(--font-display)] text-3xl leading-tight font-medium tracking-tight text-[#1F1A15] sm:text-5xl text-balance">
-                {headingText}
-              </h1>
-
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex min-w-0 items-center gap-1.5">
+                <h1 className="min-w-0 font-[family-name:var(--font-display)] text-3xl leading-tight font-medium tracking-tight text-[#1F1A15] sm:text-5xl text-balance">
+                  {headingText}
+                </h1>
                 <button
                   type="button"
                   aria-label="Edit reading"
-                  title="Edit reading"
                   onClick={() => setEditingEntry((v) => !v)}
-                  className={`inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-sm border transition-colors ${
+                  className={`shrink-0 cursor-pointer rounded-sm px-1.5 py-0.5 text-xs font-medium transition-colors ${
                     editingEntry
-                      ? "border-[#8C3227] bg-[#EFE9DC] text-[#8C3227]"
-                      : "border-[#C9BDA8] text-[#5C5145] hover:bg-[#EFE9DC] hover:text-[#1F1A15]"
+                      ? "bg-[#EFE9DC] text-[#8C3227]"
+                      : "text-[#786B5B] hover:bg-[#EFE9DC] hover:text-[#1F1A15]"
                   }`}
                 >
-                  <Pencil className="h-4 w-4" />
-                </button>
-                <button
-                  type="button"
-                  onClick={() => onToggleComplete(activeEntry.id)}
-                  className={`inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-sm px-3 sm:px-4 text-xs font-medium transition-colors whitespace-nowrap ${
-                    activeEntry.completed
-                      ? "bg-[#385842] text-[#FBF9F5] hover:bg-[#2E4836]"
-                      : "bg-[#8C3227] text-[#FBF9F5] hover:bg-[#70261D]"
-                  }`}
-                >
-                  <Check className="h-3.5 w-3.5" />
-                  {activeEntry.completed ? "Completed" : "Mark complete"}
+                  edit
                 </button>
               </div>
+
+              <button
+                type="button"
+                onClick={() => onToggleComplete(activeEntry.id)}
+                className={`inline-flex h-9 shrink-0 cursor-pointer items-center gap-1.5 rounded-sm border bg-transparent px-3 sm:px-4 text-xs font-medium transition-colors whitespace-nowrap ${
+                  activeEntry.completed
+                    ? "border-[#385842] text-[#385842] hover:bg-[#385842]/8"
+                    : "border-[#C9BDA8] text-[#5C5145] hover:border-[#8C3227] hover:text-[#8C3227]"
+                }`}
+              >
+                {activeEntry.completed && <Check className="h-3.5 w-3.5" />}
+                {activeEntry.completed ? "Completed" : "Completed?"}
+              </button>
             </div>
-            {displayedReadingTimeMin !== null && (
+            {activeEntry.kind === "study" ? (
               <p className="mt-1.5 font-[family-name:var(--font-mono)] text-xs tabular-nums text-[#786B5B]">
-                {displayedReadingTimeMin} min read
+                60+ min
               </p>
+            ) : (
+              displayedReadingTimeMin !== null && (
+                <p className="mt-1.5 font-[family-name:var(--font-mono)] text-xs tabular-nums text-[#786B5B]">
+                  {displayedReadingTimeMin} min read
+                </p>
+              )
             )}
           </div>
 
@@ -377,11 +391,13 @@ export function ReadingDesk({
                     Reading time (auto · {READING_RATE_WPM} wpm)
                   </label>
                   <div className="flex h-[38px] items-center rounded-sm border border-[#DDD3C1] bg-[#F7F3EA] px-3 font-[family-name:var(--font-mono)] text-sm tabular-nums text-[#6D6052]">
-                    {draftKind !== "reading"
-                      ? "—"
-                      : draftReadingTimeMin !== null
-                        ? `${draftReadingTimeMin} min`
-                        : "Enter valid reference"}
+                    {draftKind === "study"
+                      ? "60+ min"
+                      : draftKind !== "reading"
+                        ? "—"
+                        : draftReadingTimeMin !== null
+                          ? `${draftReadingTimeMin} min`
+                          : "Enter valid reference"}
                   </div>
                 </div>
                 <div>
@@ -418,17 +434,10 @@ export function ReadingDesk({
             </div>
           )}
 
-          {/* Translation attribution line */}
-          {activeEntry.kind === "reading" && hasLoadedBlocks && (
-            <div className="mt-5 text-xs text-[#6D6052]">
-              <span className="font-[family-name:var(--font-mono)] text-[11px] text-[#786B5B]">
-                {activeTranslation}
-              </span>
-            </div>
-          )}
+          <QuillDivider className="mt-11 mb-5 max-w-[66ch]" />
 
           {/* Main Scripture Canvas */}
-          <div className="mt-7 max-w-[66ch]">
+          <div className="max-w-[66ch]">
             {activeEntry.kind === "study" ? (
               <div className="space-y-6 py-4">
                 <p className="text-[17px] leading-[1.8] text-[#3F362D]">
@@ -460,6 +469,18 @@ export function ReadingDesk({
                     </dd>
                   </div>
                 </dl>
+                <p className="text-sm leading-relaxed text-[#6D6052]">
+                  Further reading:{" "}
+                  <a
+                    href="https://www.olivetree.com/blog/the-inductive-bible-study-method-observe-interpret-apply/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#8C3227] underline underline-offset-4 transition-colors hover:text-[#70261D]"
+                  >
+                    <span>The Inductive Bible Study Method (Olive Tree)</span>
+                    <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+                  </a>
+                </p>
               </div>
             ) : activeEntry.kind === "open" ? (
               <div className="space-y-4 py-6">
@@ -683,45 +704,18 @@ export function ReadingDesk({
                   ✦
                 </div>
 
-                {hasLebTranslation && (
+                {hasBsbTranslation && (
                   <p className="text-[11px] leading-relaxed text-[#786B5B]">
-                    Scripture quotations marked (
+                    Scripture quotations are from the{" "}
                     <a
-                      href={LEB_URL}
+                      href={BSB_URL}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="underline underline-offset-2 hover:text-[#1F1A15]"
                     >
-                      LEB
-                    </a>
-                    ) are from the{" "}
-                    <a
-                      href={LEB_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline underline-offset-2 hover:text-[#1F1A15]"
-                    >
-                      Lexham English Bible
-                    </a>
-                    . Copyright 2012{" "}
-                    <a
-                      href={LOGOS_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline underline-offset-2 hover:text-[#1F1A15]"
-                    >
-                      Logos Bible Software
-                    </a>
-                    . Lexham is a registered trademark of{" "}
-                    <a
-                      href={LOGOS_URL}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="underline underline-offset-2 hover:text-[#1F1A15]"
-                    >
-                      Logos Bible Software
-                    </a>
-                    .
+                      Berean Standard Bible
+                    </a>{" "}
+                    (BSB), placed in the public domain (CC0).
                   </p>
                 )}
 
@@ -749,10 +743,9 @@ export function ReadingDesk({
                     <button
                       type="button"
                       onClick={() => onToggleComplete(activeEntry.id)}
-                      className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm bg-[#8C3227] px-4 py-2 text-xs font-medium text-[#FBF9F5] transition-colors hover:bg-[#70261D]"
+                      className="inline-flex cursor-pointer items-center gap-1.5 rounded-sm border border-[#C9BDA8] bg-transparent px-4 py-2 text-xs font-medium text-[#5C5145] transition-colors hover:border-[#8C3227] hover:text-[#8C3227]"
                     >
-                      <Check className="h-3.5 w-3.5" />
-                      Mark complete
+                      Completed?
                     </button>
                   </div>
                 )}

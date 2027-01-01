@@ -1,19 +1,19 @@
 {
   "translations": [
     {
-      "id": "LEB",
-      "name": "Lexham English Bible (66 canonical books)",
-      "license": "Free non-commercial use · Logos",
+      "id": "BSB",
+      "name": "Berean Standard Bible",
+      "license": "Public Domain (CC0) — berean.bible",
       "includesApocrypha": false,
       "books": 66,
       "chapters": 1189,
-      "verses": 31083,
+      "verses": 31086,
       "source": "bundled"
     },
     {
       "id": "WEB",
-      "name": "World English Bible Updated (Apocrypha only)",
-      "license": "Public Domain",
+      "name": "World English Bible Updated (Apocrypha)",
+      "license": "Public Domain — eBible.org",
       "includesApocrypha": true,
       "books": 6,
       "chapters": 118,
@@ -27,7 +27,7 @@
       "slug": "genesis",
       "chapters": 50,
       "verses": 1533,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -35,7 +35,7 @@
       "slug": "exodus",
       "chapters": 40,
       "verses": 1213,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -43,7 +43,7 @@
       "slug": "leviticus",
       "chapters": 27,
       "verses": 859,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -51,7 +51,7 @@
       "slug": "numbers",
       "chapters": 36,
       "verses": 1288,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -59,7 +59,7 @@
       "slug": "deuteronomy",
       "chapters": 34,
       "verses": 959,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -67,7 +67,7 @@
       "slug": "joshua",
       "chapters": 24,
       "verses": 658,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -75,7 +75,7 @@
       "slug": "judges",
       "chapters": 21,
       "verses": 618,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -83,7 +83,7 @@
       "slug": "ruth",
       "chapters": 4,
       "verses": 85,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -91,7 +91,7 @@
       "slug": "1-samuel",
       "chapters": 31,
       "verses": 810,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -99,7 +99,7 @@
       "slug": "2-samuel",
       "chapters": 24,
       "verses": 695,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -107,7 +107,7 @@
       "slug": "1-kings",
       "chapters": 22,
       "verses": 816,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -115,7 +115,7 @@
       "slug": "2-kings",
       "chapters": 25,
       "verses": 719,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -123,7 +123,7 @@
       "slug": "1-chronicles",
       "chapters": 29,
       "verses": 942,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -131,7 +131,7 @@
       "slug": "2-chronicles",
       "chapters": 36,
       "verses": 822,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -139,15 +139,15 @@
       "slug": "ezra",
       "chapters": 10,
       "verses": 280,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
       "book": "Nehemiah",
       "slug": "nehemiah",
       "chapters": 13,
-      "verses": 405,
-      "translation": "LEB",
+      "verses": 406,
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -155,7 +155,7 @@
       "slug": "esther",
       "chapters": 10,
       "verses": 167,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -163,7 +163,7 @@
       "slug": "job",
       "chapters": 42,
       "verses": 1070,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -171,7 +171,7 @@
       "slug": "psalms",
       "chapters": 150,
       "verses": 2461,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -179,7 +179,7 @@
       "slug": "proverbs",
       "chapters": 31,
       "verses": 915,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -187,7 +187,7 @@
       "slug": "ecclesiastes",
       "chapters": 12,
       "verses": 222,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -195,7 +195,7 @@
       "slug": "song-of-songs",
       "chapters": 8,
       "verses": 117,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -203,7 +203,7 @@
       "slug": "isaiah",
       "chapters": 66,
       "verses": 1292,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -211,7 +211,7 @@
       "slug": "jeremiah",
       "chapters": 52,
       "verses": 1364,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -219,7 +219,7 @@
       "slug": "lamentations",
       "chapters": 5,
       "verses": 154,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -227,7 +227,7 @@
       "slug": "ezekiel",
       "chapters": 48,
       "verses": 1273,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -235,7 +235,7 @@
       "slug": "daniel",
       "chapters": 12,
       "verses": 357,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -243,7 +243,7 @@
       "slug": "hosea",
       "chapters": 14,
       "verses": 197,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -251,7 +251,7 @@
       "slug": "joel",
       "chapters": 3,
       "verses": 73,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -259,7 +259,7 @@
       "slug": "amos",
       "chapters": 9,
       "verses": 146,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -267,7 +267,7 @@
       "slug": "obadiah",
       "chapters": 1,
       "verses": 21,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -275,7 +275,7 @@
       "slug": "jonah",
       "chapters": 4,
       "verses": 48,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -283,7 +283,7 @@
       "slug": "micah",
       "chapters": 7,
       "verses": 105,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -291,7 +291,7 @@
       "slug": "nahum",
       "chapters": 3,
       "verses": 47,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -299,7 +299,7 @@
       "slug": "habakkuk",
       "chapters": 3,
       "verses": 56,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -307,7 +307,7 @@
       "slug": "zephaniah",
       "chapters": 3,
       "verses": 53,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -315,7 +315,7 @@
       "slug": "haggai",
       "chapters": 2,
       "verses": 38,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -323,7 +323,7 @@
       "slug": "zechariah",
       "chapters": 14,
       "verses": 211,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -331,7 +331,7 @@
       "slug": "malachi",
       "chapters": 4,
       "verses": 55,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "OT"
     },
     {
@@ -339,7 +339,7 @@
       "slug": "matthew",
       "chapters": 28,
       "verses": 1068,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -347,7 +347,7 @@
       "slug": "mark",
       "chapters": 16,
       "verses": 673,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -355,7 +355,7 @@
       "slug": "luke",
       "chapters": 24,
       "verses": 1149,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -363,23 +363,23 @@
       "slug": "john",
       "chapters": 21,
       "verses": 878,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
       "book": "Acts",
       "slug": "acts",
       "chapters": 28,
-      "verses": 1002,
-      "translation": "LEB",
+      "verses": 1003,
+      "translation": "BSB",
       "testament": "NT"
     },
     {
       "book": "Romans",
       "slug": "romans",
       "chapters": 16,
-      "verses": 430,
-      "translation": "LEB",
+      "verses": 432,
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -387,15 +387,15 @@
       "slug": "1-corinthians",
       "chapters": 16,
       "verses": 437,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
       "book": "2 Corinthians",
       "slug": "2-corinthians",
       "chapters": 13,
-      "verses": 256,
-      "translation": "LEB",
+      "verses": 257,
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -403,7 +403,7 @@
       "slug": "galatians",
       "chapters": 6,
       "verses": 149,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -411,7 +411,7 @@
       "slug": "ephesians",
       "chapters": 6,
       "verses": 155,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -419,7 +419,7 @@
       "slug": "philippians",
       "chapters": 4,
       "verses": 104,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -427,7 +427,7 @@
       "slug": "colossians",
       "chapters": 4,
       "verses": 95,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -435,7 +435,7 @@
       "slug": "1-thessalonians",
       "chapters": 5,
       "verses": 89,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -443,7 +443,7 @@
       "slug": "2-thessalonians",
       "chapters": 3,
       "verses": 47,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -451,7 +451,7 @@
       "slug": "1-timothy",
       "chapters": 6,
       "verses": 113,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -459,7 +459,7 @@
       "slug": "2-timothy",
       "chapters": 4,
       "verses": 83,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -467,7 +467,7 @@
       "slug": "titus",
       "chapters": 3,
       "verses": 46,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -475,7 +475,7 @@
       "slug": "philemon",
       "chapters": 1,
       "verses": 25,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -483,7 +483,7 @@
       "slug": "hebrews",
       "chapters": 13,
       "verses": 303,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -491,7 +491,7 @@
       "slug": "james",
       "chapters": 5,
       "verses": 108,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -499,7 +499,7 @@
       "slug": "1-peter",
       "chapters": 5,
       "verses": 105,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -507,7 +507,7 @@
       "slug": "2-peter",
       "chapters": 3,
       "verses": 61,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -515,7 +515,7 @@
       "slug": "1-john",
       "chapters": 5,
       "verses": 105,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -523,15 +523,15 @@
       "slug": "2-john",
       "chapters": 1,
       "verses": 13,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
       "book": "3 John",
       "slug": "3-john",
       "chapters": 1,
-      "verses": 15,
-      "translation": "LEB",
+      "verses": 14,
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -539,15 +539,15 @@
       "slug": "jude",
       "chapters": 1,
       "verses": 25,
-      "translation": "LEB",
+      "translation": "BSB",
       "testament": "NT"
     },
     {
       "book": "Revelation",
       "slug": "revelation",
       "chapters": 22,
-      "verses": 405,
-      "translation": "LEB",
+      "verses": 404,
+      "translation": "BSB",
       "testament": "NT"
     },
     {
@@ -601,5 +601,5 @@
   ],
   "totalBooks": 72,
   "totalChapters": 1307,
-  "totalVerses": 34717
+  "totalVerses": 34720
 }

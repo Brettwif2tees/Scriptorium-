@@ -74,7 +74,7 @@ export interface BundledBookMeta {
   testament: "OT" | "NT" | "Deuterocanon";
 }
 
-export type TranslationId = "WEB" | "LEB";
+export type TranslationId = "WEB" | "BSB";
 
 export interface BundledTranslationMeta {
   id: TranslationId;

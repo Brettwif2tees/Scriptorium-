@@ -428,11 +428,13 @@ export function PlanEditor({
                         </div>
                       </td>
                       <td className="py-2 px-2 text-right font-[family-name:var(--font-mono)] text-xs tabular-nums text-[#786B5B]">
-                        {draft.kind !== "reading"
-                          ? "—"
-                          : draftReadingTimeMin !== null
-                            ? draftReadingTimeMin
-                            : "—"}
+                        {draft.kind === "study"
+                          ? "60+"
+                          : draft.kind !== "reading"
+                            ? "—"
+                            : draftReadingTimeMin !== null
+                              ? draftReadingTimeMin
+                              : "—"}
                       </td>
                       <td className="py-2 pl-2 text-right whitespace-nowrap">
                         <button
@@ -483,7 +485,9 @@ export function PlanEditor({
                         </button>
                       </td>
                       <td className="py-2.5 px-2 text-right font-[family-name:var(--font-mono)] text-xs tabular-nums text-[#786B5B]">
-                        {entry.readingTimeMin ?? "—"}
+                        {entry.kind === "study"
+                          ? "60+"
+                          : (entry.readingTimeMin ?? "—")}
                       </td>
                       <td className="py-2.5 pl-2 text-right whitespace-nowrap">
                         <div className="inline-flex items-center gap-1 text-[#786B5B]">
