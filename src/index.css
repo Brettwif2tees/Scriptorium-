@@ -1,0 +1,240 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-serif: "Source Serif 4", Georgia, Cambria, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-vellum: #F7F3EA;
+  --color-vellum-deep: #EFE9DC;
+  --color-vellum-hover: #EAE2D2;
+  --color-parchment-rule: #DDD3C1;
+  --color-parchment-strong: #C9BDA8;
+  --color-ink: #1F1A15;
+  --color-ink-muted: #5C5145;
+  --color-ink-subtle: #786B5B;
+  --color-rubric: #8C3227;
+  --color-rubric-hover: #70261D;
+  --color-iron-olive: #385842;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  font-family: var(--font-serif);
+  background-color: #F7F3EA;
+  color: #1F1A15;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #F7F3EA;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(255, 252, 245, 0.72), transparent 70%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.028'/%3E%3C/svg%3E");
+}
+
+/* Classical drop cap for the opening paragraph of a reading */
+.scriptorium-dropcap::first-letter {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 3.35rem;
+  line-height: 0.78;
+  float: left;
+  margin-right: 0.5rem;
+  margin-top: 0.14rem;
+  color: #8C3227;
+}
+
+/* Authentic small caps for divine name (LORD) matching source Bibles */
+.bible-smcaps {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
+/* Source-faithful Bible paragraph & poetry line indentation */
+.bible-para {
+  margin: 0;
+  text-indent: 1.5em;
+}
+
+.bible-para-flush {
+  margin: 0;
+  text-indent: 0;
+}
+
+.bible-para-indent {
+  margin: 0.35em 0;
+  padding-left: 2em;
+  text-indent: 0;
+}
+
+.bible-q1 {
+  margin: 0;
+  padding-left: 2.25em;
+  text-indent: -1.25em;
+}
+
+.bible-q2 {
+  margin: 0;
+  padding-left: 3.5em;
+  text-indent: -1.25em;
+}
+
+.bible-q3 {
+  margin: 0;
+  padding-left: 4.75em;
+  text-indent: -1.25em;
+}
+
+.bible-stanza-break {
+  height: 0.9em;
+}
+
+/* Subtle horizontal scroll ornament hairline */
+.ornament-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  color: #B4A58E;
+}
+
+.ornament-rule::before,
+.ornament-rule::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #DDD3C1;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFE9DC;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9BDA8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B4A58E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ── Candlelight Dark Theme (html.dark) ─────────────────────────────── */
+html.dark {
+  color-scheme: dark;
+  background-color: #17130F;
+  color: #EDE4D5;
+}
+
+html.dark body {
+  background-color: #17130F;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(160, 120, 74, 0.075), transparent 70%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+  color: #EDE4D5;
+}
+
+html.dark .scriptorium-dropcap::first-letter {
+  color: #D96E5F;
+}
+
+html.dark .ornament-rule {
+  color: #7D6D58;
+}
+
+html.dark .ornament-rule::before,
+html.dark .ornament-rule::after {
+  background-color: #352C23;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #1E1914;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #4A3E32;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #615243;
+}
+
+html.dark header svg {
+  filter: drop-shadow(0 0 1px rgba(237, 228, 213, 0.35));
+}
+
+html.dark img.mix-blend-multiply {
+  filter: invert(0.88) sepia(0.22);
+  mix-blend-mode: screen;
+}
+
+/* Backgrounds */
+html.dark .bg-\[\#F7F3EA\] { background-color: #17130F; }
+html.dark .bg-\[\#F7F3EA\]\/95 { background-color: rgba(23, 19, 15, 0.94); }
+html.dark .bg-\[\#FBF9F5\] { background-color: #201B16; }
+html.dark .bg-\[\#EFE9DC\] { background-color: #2A231C; }
+html.dark .bg-\[\#EFE9DC\]\/75 { background-color: rgba(42, 35, 28, 0.75); }
+html.dark .bg-\[\#EFE9DC\]\/70 { background-color: rgba(42, 35, 28, 0.7); }
+html.dark .bg-\[\#EFE9DC\]\/65 { background-color: rgba(42, 35, 28, 0.65); }
+html.dark .bg-\[\#DDD3C1\] { background-color: #352C23; }
+html.dark .bg-\[\#1F1A15\]\/40 { background-color: rgba(0, 0, 0, 0.65); }
+html.dark .bg-\[\#8C3227\] { background-color: #9C3B2F; }
+html.dark .bg-\[\#8C3227\]\/8 { background-color: rgba(217, 110, 95, 0.14); }
+html.dark .bg-\[\#385842\] { background-color: #3C6348; }
+html.dark .bg-\[\#385842\]\/8 { background-color: rgba(126, 178, 143, 0.14); }
+
+/* Hover backgrounds */
+html.dark .hover\:bg-\[\#F7F3EA\]:hover { background-color: #17130F; }
+html.dark .hover\:bg-\[\#EFE9DC\]:hover { background-color: #2A231C; }
+html.dark .hover\:bg-\[\#EFE9DC\]\/60:hover { background-color: rgba(42, 35, 28, 0.65); }
+html.dark .hover\:bg-\[\#EFE9DC\]\/45:hover { background-color: rgba(42, 35, 28, 0.5); }
+html.dark .hover\:bg-\[\#EAE2D2\]:hover { background-color: #332A22; }
+html.dark .hover\:bg-\[\#70261D\]:hover { background-color: #B14739; }
+html.dark .hover\:bg-\[\#2E4836\]:hover { background-color: #487556; }
+
+/* Text (intentionally preserves light cream text-[#FBF9F5] on colored buttons) */
+html.dark .text-\[\#1F1A15\] { color: #EDE4D5; }
+html.dark .text-\[\#3F362D\] { color: #DED3C0; }
+html.dark .text-\[\#5C5145\] { color: #C2B4A1; }
+html.dark .text-\[\#6D6052\] { color: #B2A490; }
+html.dark .text-\[\#786B5B\] { color: #A69783; }
+html.dark .text-\[\#9C8E7C\] { color: #8A7B69; }
+html.dark .text-\[\#C9BDA8\] { color: #5C4F40; }
+html.dark .text-\[\#8C3227\] { color: #D96E5F; }
+html.dark .text-\[\#8C3227\]\/75 { color: rgba(217, 110, 95, 0.85); }
+html.dark .text-\[\#385842\] { color: #7EB28F; }
+html.dark .placeholder\:text-\[\#9C8E7C\]::placeholder { color: #807261; }
+
+/* Hover text */
+html.dark .hover\:text-\[\#1F1A15\]:hover { color: #F5EFE4; }
+html.dark .hover\:text-\[\#8C3227\]:hover { color: #E28072; }
+html.dark .hover\:text-\[\#70261D\]:hover { color: #EE9588; }
+
+/* Borders */
+html.dark .border-\[\#DDD3C1\] { border-color: #352C23; }
+html.dark .border-\[\#DDD3C1\]\/70 { border-color: rgba(53, 44, 35, 0.75); }
+html.dark .border-\[\#DDD3C1\]\/60 { border-color: rgba(53, 44, 35, 0.65); }
+html.dark .border-\[\#C9BDA8\] { border-color: #4A3E32; }
+html.dark .border-\[\#B4A58E\] { border-color: #5E4F40; }
+html.dark .border-\[\#8C3227\] { border-color: #C75D4E; }
+html.dark .border-\[\#8C3227\]\/70 { border-color: rgba(217, 110, 95, 0.7); }
+html.dark .border-\[\#8C3227\]\/40 { border-color: rgba(217, 110, 95, 0.45); }
+html.dark .border-\[\#8C3227\]\/35 { border-color: rgba(217, 110, 95, 0.4); }
+html.dark .border-\[\#385842\] { border-color: #6B9D7B; }
+html.dark .border-\[\#385842\]\/30 { border-color: rgba(126, 178, 143, 0.35); }
+html.dark .focus\:border-\[\#8C3227\]:focus { border-color: #D96E5F; }
+html.dark .accent-\[\#8C3227\] { accent-color: #C75D4E; }
+

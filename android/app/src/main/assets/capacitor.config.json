@@ -1,0 +1,12 @@
+{
+	"appId": "com.scriptorium.bible",
+	"appName": "Scriptorium",
+	"webDir": "dist",
+	"android": {
+		"backgroundColor": "#F7F3EA",
+		"allowMixedContent": false
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Scriptorium — Bible in a Year",
+  "description": "A serene, editable inductive Bible in a year reading plan anchored to the first Monday of the year, with local CSB scripture loading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
